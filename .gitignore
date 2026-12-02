@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Runtime data
+backend/quarantine_temp/*
+!backend/quarantine_temp/.gitkeep
+*.db
+*.sqlite3
+.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+*.tsbuildinfo
+.quarantine/
+.quarantine*/
+*.log
+
+# Generated local audit snapshots
+frontend/audit*.json
+frontend/audit-*.json
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local audit extraction
+docs_blueprint_extract.txt
+frontend/tsconfig*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+.pytest_cache/
+**/__pycache__/
+
